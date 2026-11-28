@@ -1,6 +1,7 @@
 ---
 title: "Moonlight Build Day 13 - The Night the Robots Did the Reading"
 date: 2026-11-26
+category: moonlight
 ---
 
 # Moonlight Build Day 13 - The Night the Robots Did the Reading
