@@ -33,7 +33,7 @@ Why this matters: every number on a page now comes from one release we have chec
 
 Our own copy is what made this possible. First we planned the addresses and the redirects from the old links (207). Then we built a file that holds every disease page, ready-made from our copy (215), and drew the pages on the server so they open at once and work without scripts (221). The links on the page became real links that Google can follow (231).
 
-![The cystic fibrosis page on a phone](/assets/images/moonlight/day-20/01-cystic-fibrosis-page.png)
+![The cystic fibrosis page on a phone](/assets/images/01-cystic-fibrosis-page.png)
 *Cystic fibrosis, at its own address: name, description, tiles and tabs.*
 
 Because the page build has to happen inside the image, we fixed the image so the build step was allowed in (225, 227). HEAD requests now get the same answer as GET (222).
@@ -44,7 +44,7 @@ Building 20,562 pages takes real computing. Every merge to main starts a fresh b
 
 The sitemap and robots.txt were built but kept switched off (218), with a runbook for sending plain http to https (217). The hidden labels for Google, called structured data, were built and also switched off (230). We are keeping those off until a clinician has seen how they read. A smoke check now opens 12 real disease pages after every deploy and fails loudly if anything is wrong (219).
 
-![Moonlight's sitemap](/assets/images/moonlight/day-20/02-sitemap.png)
+![Moonlight's sitemap](/assets/images/02-sitemap.png)
 *The sitemap: the A to Z pages first, then the 3,273 disease pages, one line each.*
 
 ### Trials
@@ -64,7 +64,7 @@ Two design reviews came in as documents: one on the disease page (202) and one w
 - A new layout for the top of the page: name, description, tiles, then tabs (244).
 - Each tab now counts only its own main list, and every folded box shows its own count (248). Before, the Approved tab could say 30 while only 1 card showed.
 
-![Bronchiectasis tabs before and after](/assets/images/moonlight/day-20/03-tabs-before-after.png)
+![Bronchiectasis tabs before and after](/assets/images/03-tabs-before-after.png)
 *Bronchiectasis. Before: the tile said 1 approved but the tab said 30. After: the tab says 1, and the wider-group box shows its own 29.*
 
 ### Fixing the data
@@ -72,7 +72,7 @@ Two design reviews came in as documents: one on the disease page (202) and one w
 - **Fragile X.** The description from the database was wrong for fragile X, so we hide it by hand (239). We will tell Open Targets.
 - **"Hereditary disease" is too broad.** It put asfotase alfa, a medicine for a bone disease, on 1,069 pages of genetic diseases that have nothing to do with it. One rule removed it from all of them (245).
 
-![The fragile X page](/assets/images/moonlight/day-20/04-fragile-x.png)
+![The fragile X page](/assets/images/04-fragile-x.png)
 *Fragile X now: no wrong description, 0 approved, 28 medicines in trials and 14 new clues.*
 
 - **Red lines.** Three eye-pressure drops got a red line on high blood pressure (226), and tetrabenazine got one on essential tremor (228). A red line means the database lists the medicine as approved, but no label we could find agrees.
@@ -90,20 +90,20 @@ I went to bed. Papa and the agents kept going.
 
 - **Switching on.** A check of the live site said GO. Papa switched on the redirects, then the sitemap, and the sitemap was sent to Google. Old links like /?disease=MONDO_0009061 now land on /disease/cystic-fibrosis.
 
-![Search Console sitemap screen](/assets/images/moonlight/day-20/05-search-console.png)
+![Search Console sitemap screen](/assets/images/05-search-console.png)
 *Google read the sitemap the same day: Success, 3,273 pages found.*
 
 - **The trials file again.** The new trials file landed in the same place as the old one, so the site could not build until we pointed it at the new file (250). Nothing on the live site broke, because of the fingerprint check.
 - **Small fixes.** The ClinicalTrials.gov-only box counts medicines, not trials, and the tabs never wrap on a small phone (249). Labels on the cards got plainer (251).
 - **The disease A to Z** (253). A letter grid with how many diseases sit behind each letter, one page per letter, and big letters like C and P split into "Ca", "Ch" and so on. It has its own search that works even with scripts off, and it finds other names too. Papa cleared the words on that page so it could ship; I will sign them.
 
-![The disease A to Z](/assets/images/moonlight/day-20/06-diseases-a-to-z.png)
+![The disease A to Z](/assets/images/06-diseases-a-to-z.png)
 *moonlightclues.com/diseases: every letter shows how many diseases sit behind it.*
 
-![Letter C of the disease index](/assets/images/moonlight/day-20/07-letter-c.png)
+![Letter C of the disease index](/assets/images/07-letter-c.png)
 *Letter C has 359 diseases, so it is split into C3, Ca, Ce, Ch and so on.*
 
-![Searching for flu](/assets/images/moonlight/day-20/08-search-flu.png)
+![Searching for flu](/assets/images/08-search-flu.png)
 *Search works even with scripts off. "flu" finds Orthomyxoviridae infectious disease first, its database name, and says why.*
 
 ## News from outside
