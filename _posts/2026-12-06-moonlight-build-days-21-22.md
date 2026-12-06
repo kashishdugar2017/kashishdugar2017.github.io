@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Moonlight Build Days 21-22 - Moonlight 1.5 Is Live"
-date: 2026-12-06 23:59:00 +0530
+date: 2026-12-06 10:30:00 +0530
 category: moonlight
 description: "58 merges in three days: a page for every medicine and every protein, one search for all three, a new home page with tonight's real moon, and a release we can name: Moonlight 1.5."
 ---
