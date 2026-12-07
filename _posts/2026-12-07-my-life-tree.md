@@ -123,5 +123,28 @@ mod fav {
 - `super` means "go up to the parent". My struct is at the top, so inside `fav` I needed `use super::PersnalotiesAndFavs;`.
 - Rust said my struct was "never constructed", even though I made it! That's because the function `fav` is never called, so everything inside it counts as dead too.
 
+## From 37 Warnings to 0
+Later I made my life crate public, to see the warnings go away.
+
+- I put `pub` in front of every `mod`, `fn` and `enum`. The warnings went from 37 to 2.
+- `pub let` doesn't work! `pub` is only for things in a module, not a `let` inside a function.
+- Warning 1 was "unused variable: `favs`". I followed Rust's help and renamed it `_favs`. The underscore means "I know it's unused".
+- Warning 2 was "fields are never read". Making a struct `pub` doesn't make its fields public. Each field needs its own `pub`. Enums are different: a `pub` enum makes all its variants public.
+
+```rust
+pub struct PersnalotiesAndFavs {
+    pub age: u32,
+    pub fav_food: String,
+    pub fav_color: String,
+    pub fav_book: String,
+    pub qualities: String,
+    pub dream_job: String,
+    pub sfav_reastraunt: String,
+    pub fav_place: String,
+}
+```
+
+`cargo build`: 0 errors, 0 warnings. 🎉
+
 ## What I Liked
 Everything
