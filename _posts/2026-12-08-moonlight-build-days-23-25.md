@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Moonlight Build Days 23-25 - AI Assistants Can Now Read Moonlight"
-date: 2026-12-08 18:30:00 +0530
+date: 2026-12-08 18:00:00 +0530
 category: moonlight
 description: "54 merges in three days: AI assistants can now read Moonlight through its MCP server, the pages are a dataset on Zenodo, and protein pages have a 3D view."
 ---
