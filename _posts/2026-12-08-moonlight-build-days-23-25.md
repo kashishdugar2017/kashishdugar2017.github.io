@@ -1,10 +1,12 @@
 ---
-category: moonlight
-date: 2026-12-08
+layout: post
 title: "Moonlight Build Days 23-25 - AI Assistants Can Now Read Moonlight"
+date: 2026-12-08 18:30:00 +0530
+category: moonlight
+description: "54 merges in three days: AI assistants can now read Moonlight through its MCP server, the pages are a dataset on Zenodo, and protein pages have a 3D view."
 ---
 
-[Moonlight](https://moonlightclues.com) is an open-source explorer of diseases, medicines and proteins, built from public research data. I lead the product and the tech. Papa runs the sprint. MAIN is the planning window that writes the tickets and checks every pull request before it merges.
+*Team Moonlight: I lead the product and the tech, Papa runs the sprint with me, and AI agents write the code. One planning window (MAIN) writes the tickets and checks every pull request before anything is merged.*
 
 ## The short version
 
@@ -44,11 +46,11 @@ Two rules we kept:
 - The page loads nothing from outside until you tap. The shape then comes from AlphaFold DB (EMBL-EBI), and the line under the button says so. This changes my 15 November rule that the page loads nothing from outside, and I accept that change.
 - The button first said "See the shape in 3D". Papa said it felt like a science fair. It now says "View in 3D".
 
-![A protein's predicted shape in 3D on a Moonlight protein page]({{ '/assets/images/build-23-25/protein-3d.png' | relative_url }})
+![A protein's predicted shape in 3D on a Moonlight protein page](/assets/images/protein-3d.png)
 
 *The APP protein in 3D. The colours show how sure AlphaFold is about each part.*
 
-<video controls playsinline width="100%" src="{{ '/assets/video/moonlight-protein-3d.mp4' | relative_url }}"></video>
+<video controls playsinline width="100%" src="/assets/images/moonlight-protein-3d.mp4"></video>
 
 *Our short film about the 3D view: what a protein is, and how to turn one with your finger.*
 
@@ -59,7 +61,7 @@ Two rules we kept:
 - Five more everyday words open the right page: sugar, cholesterol, blood pressure, BP and insulin (358).
 - Processes, traits and broad labels such as "Memory" keep their page but are no longer listed as diseases. In search they carry a small tag: Process, Trait or Label (344, 350, 355). A page that has approved medicines, such as menopause, stays listed.
 
-![Searching for "sugar" puts Diabetes mellitus first]({{ '/assets/images/build-23-25/search-sugar.png' | relative_url }})
+![Searching for "sugar" puts Diabetes mellitus first](/assets/images/search-sugar.png)
 
 *Type "sugar" and Diabetes mellitus comes first.*
 
@@ -79,7 +81,7 @@ Every disease, medicine and protein page is now in one archive of 13 files: **Mo
 
 What I liked most: a second set of agents rebuilt the whole archive from the same commit without looking at the first build, and every file matched exactly. Where a source's terms do not let us pass its links on, we kept the row and removed the link, and the file says so. Label text is not in the archive.
 
-![The Moonlight dataset's page on Zenodo]({{ '/assets/images/build-23-25/zenodo-record.png' | relative_url }})
+![The Moonlight dataset's page on Zenodo](/assets/images/zenodo-record.png)
 
 *The dataset's page on Zenodo.*
 
@@ -100,11 +102,11 @@ Before strangers used it, an assistant answered 30 test questions through the se
 
 To add Moonlight to your assistant, go to [moonlightclues.com/add](https://moonlightclues.com/add).
 
-![The Add page, with the MCP address and the steps for each assistant]({{ '/assets/images/build-23-25/add-page.png' | relative_url }})
+![The Add page, with the MCP address and the steps for each assistant](/assets/images/add-page.png)
 
 *The Add page: copy the address, pick your assistant, follow the steps.*
 
-![The card we share: Ask your AI assistant to read Moonlight]({{ '/assets/images/moonlight-mcp-card.jpg' | relative_url }})
+![The card we share: Ask your AI assistant to read Moonlight](/assets/images/moonlight-mcp-card.jpg)
 
 *Connections worth reading about, never treatments.*
 
@@ -112,7 +114,7 @@ To add Moonlight to your assistant, go to [moonlightclues.com/add](https://moonl
 
 The footer on every page now ends "Paper & Dataset", and a new line says "For AI Assistants: MCP Server." (366, 368).
 
-![The new footer on a phone]({{ '/assets/images/build-23-25/footer.png' | relative_url }})
+![The new footer on a phone](/assets/images/footer.png)
 
 On phones the email now sits close under "Contact". The links on the Add page were tidied the same way, and its counting sentence now uses the Privacy page's own words (369).
 
