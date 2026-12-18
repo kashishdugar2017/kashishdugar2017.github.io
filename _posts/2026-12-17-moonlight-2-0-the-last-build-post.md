@@ -1,10 +1,10 @@
 ---
 category: moonlight
 date: 2026-12-17
-title: "Moonlight 2.0: the last build post"
+title: "Moonlight 2.0: The last build post"
 ---
 
-Moonlight 2.0 is built, and the build is frozen. This post covers every change since the last one, which ended at pull request 504 on Monday. It is also the last post in this series, and I will explain why near the end.
+*Moonlight 2.0 is built, and the build is frozen. This post covers every change since the last one, which ended at pull request 504 on Monday. It is also the last post in this series, and I will explain why near the end.*
 
 As always: Moonlight is for learning and research exploration, not medical advice. Never start, stop or change any medicine without a doctor.
 
@@ -46,7 +46,13 @@ Moonlight reads from eight sources: Open Targets, ChEMBL, ClinicalTrials.gov, Un
 
 ![The For scientists box on a protein page](/assets/images/moonlight-2-0-for-scientists.png)
 
-## Since the last post: 64 changes in four days
+## The film: For scientists
+
+This short film shows the scientist view on the ERBB2 page: one amino acid, number 845, shown in gold on the protein's shape.
+
+<video controls preload="metadata" width="100%" src="/assets/images/moonlight-2-0-for-scientists-film.mp4"></video>
+
+## Since the last post: 66 changes in four days
 
 ### Moonlight inside your chat
 
@@ -126,6 +132,7 @@ Moonlight reads from eight sources: Open Targets, ChEMBL, ClinicalTrials.gov, Un
 - #564 Dataset version 2, the script
 - #565 The trials file refreshes itself
 - #567 Dataset opens with the site's line
+- #571 The dataset's README counts its own numbers
 
 ### Behind the scenes
 
@@ -136,7 +143,8 @@ Moonlight reads from eight sources: Open Targets, ChEMBL, ClinicalTrials.gov, Un
 - #517 Last old pins retired
 - #535 One crawler blocked, limits ready
 - #538 New words wait for sign-off
-- The last change of all: every word signed, and the build frozen
+- #569 Every word signed, and the build frozen
+- #570 The visitor limit and memory settings written down
 
 ## What went wrong
 
